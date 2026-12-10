@@ -254,6 +254,11 @@ Responda:
 4. Por que isso acontece?
 5. Como o JavaScript processa essa declaração?
 
+Respostas
+1. sim
+2. undefined
+3. "Lucas"
+4. porque no primeiro 
 ### Exercício 11 — Hoisting com let
 
 Analise:
